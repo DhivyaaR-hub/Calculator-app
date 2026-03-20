@@ -1,7 +1,7 @@
 let display = document.getElementById("display");
 
 function appendValue(value) {
-    display.value += value;  // DOM manipulation
+    display.value += value;  
 }
 
 function clearDisplay() {
@@ -10,8 +10,8 @@ function clearDisplay() {
 
 function calculate() {
     try {
-        display.value = eval(display.value); // function + logic
+        display.value = eval(display.value);
     } catch {
-        display.value = "Error"; // conditional
+        display.value = "Error"; 
     }
 }
