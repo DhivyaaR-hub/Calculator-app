@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+h1 {
+  margin-top: 30px;
+  font-size: 42px;
+  color: #00f7ff;
+  text-shadow:
+    0 0 10px #00f7ff,
+    0 0 20px #00e0ff,
+    0 0 40px #0077ff;
+}
+
+/* Calculator Container */
+.calculator {
+  margin-top: 40px;
+  padding: 30px;
+  width: 380px; /* bigger */
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 30px rgba(0,255,255,0.3);
+}
+
+/* Display */
+#display {
+  width: 100%;
+  height: 75px;
+  font-size: 30px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 12px;
+  text-align: right;
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Buttons */
+button {
+  height: 80px;
+  font-size: 22px;
+  border: none;
+  border-radius: 15px;
+  background: #1c1c1c;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover Effect */
+button:hover {
+  background: #00f7ff;
+  color: black;
+  box-shadow: 0 0 15px #00f7ff;
+}
+
+/* Click Effect */
+button:active {
+  transform: scale(0.95);
+}
